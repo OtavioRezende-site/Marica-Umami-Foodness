@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umami Foodness em Maricá com cardápio digital</title>
+<meta name="description" content="Espaço multi culinária com sushi, pokes com nomes das praias de Maricá, delivery e atendimento presencial num ambiente reservado.">
+<meta property="og:title" content="Umami Foodness em Maricá"><meta property="og:description" content="Espaço multi culinária com sushi, pokes com nomes das praias de Maricá, delivery e atendimento presencial num ambiente reservado.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://otaviorezende-site.github.io/Marica-Umami-Foodness/">
+<meta property="og:image" content="https://otaviorezende-site.github.io/Marica-Umami-Foodness/og.svg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://otaviorezende-site.github.io/Marica-Umami-Foodness/og.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#f6f1e7;--ink:#1d2a26;--mut:#5c6b64;--acc:#0f766e;--acc2:#c2410c;--card:#fffdf7;--line:#e3d9c6;--fh:'Cormorant Garamond',serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}img{max-width:100%}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;align-items:center;gap:14px;padding:12px 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--fh);font-weight:900;letter-spacing:.02em;display:flex;gap:10px;align-items:center}
+.brand img{width:40px;height:40px;object-fit:contain;border-radius:50%;background:#fff}
+.top nav{margin-left:auto;display:flex;gap:18px;font-weight:600;font-size:14px}.top nav a{text-decoration:none}
+.selo{position:fixed;left:14px;bottom:14px;z-index:45;background:var(--acc);color:#111;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hero{min-height:100svh;display:grid;align-items:center;padding:120px 6vw 70px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20%;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--acc) 34%,transparent),transparent 42%),radial-gradient(circle at 12% 85%,color-mix(in srgb,var(--acc2) 30%,transparent),transparent 45%);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(3%,2%) scale(1.06)}}
+.hero-in{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;max-width:1240px;margin:auto;width:100%}
+.kicker{text-transform:uppercase;letter-spacing:.22em;font-weight:800;color:var(--acc);font-size:13px}
+h1{font-family:var(--fh);font-size:clamp(44px,7.2vw,96px);line-height:.98;margin:16px 0}
+.sub{font-size:clamp(17px,2vw,22px);color:var(--mut);line-height:1.55;max-width:620px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--acc);transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}.btn.fill{background:var(--acc);color:#141414}
+.visual{position:relative;display:grid;place-items:center;min-height:420px}
+.plate{width:min(430px,82vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:clamp(120px,18vw,210px);background:radial-gradient(circle,color-mix(in srgb,var(--card) 70%,#fff) 0 58%,var(--card) 59% 72%,transparent 73%);box-shadow:0 40px 90px rgba(0,0,0,.35);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-16px) rotate(-2deg)}}
+.visual .logo{position:absolute;bottom:6px;right:2%;width:150px;height:150px;object-fit:contain;border-radius:28px;background:#fff;padding:8px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.orbit{position:absolute;width:min(520px,92vw);height:min(520px,92vw);border:2px dashed color-mix(in srgb,var(--acc) 55%,transparent);border-radius:50%;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.marquee{overflow:hidden;background:var(--acc);color:#141414;font-family:var(--fh);font-weight:900;padding:16px 0;}
+.marquee div{white-space:nowrap;display:inline-block;animation:mq 22s linear infinite;font-size:20px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:100px 6vw}.wrap{max-width:1240px;margin:auto}
+h2{font-family:var(--fh);font-size:clamp(34px,5vw,64px);line-height:1.02;margin:10px 0 20px}
+.lead{color:var(--mut);font-size:19px;line-height:1.65;max-width:760px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:42px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.fact b{color:var(--acc);text-transform:uppercase;letter-spacing:.14em;font-size:12px}
+.fact p{line-height:1.55;color:var(--mut)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin:34px 0 8px}
+.search{flex:1 1 260px;padding:16px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px}
+.chip{padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:700;cursor:pointer}
+.chip.on{background:var(--acc);color:#141414;border-color:var(--acc)}
+.cat{font-family:var(--fh);font-size:28px;margin:46px 0 6px;color:var(--acc)}
+.item{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px 4px;border-bottom:1px solid var(--line)}
+.item h3{margin:0 0 6px;font-size:20px}.item p{margin:0;color:var(--mut);line-height:1.5;max-width:680px}
+.price{font-weight:900;font-size:19px;white-space:nowrap}
+.add{margin-top:10px;background:var(--acc);color:#141414;border:0;border-radius:999px;padding:11px 18px;font-weight:800;cursor:pointer}
+.add:hover{filter:brightness(1.08)}
+.bagbtn{position:fixed;right:16px;bottom:16px;z-index:46;background:var(--acc2);color:#fff;border:0;border-radius:999px;padding:17px 24px;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 18px 40px rgba(0,0,0,.4);max-width:calc(100vw - 130px)}
+.drawer{position:fixed;inset:0;z-index:60;display:none}.drawer.open{display:block}
+.scrim{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.panel{position:absolute;right:0;top:0;bottom:0;width:min(440px,94vw);background:var(--card);color:var(--ink);padding:26px;overflow:auto}
+.panel h2{font-size:34px}.row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;gap:8px;align-items:center}.qty button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+.panel input,.panel textarea{width:100%;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin:8px 0 14px;font:inherit}
+.total{font-size:22px;font-weight:900;display:flex;justify-content:space-between;margin:20px 0}
+.send{display:block;text-align:center;background:#22c55e;color:#062b14;padding:17px;border-radius:999px;font-weight:900;text-decoration:none}
+.close{float:right;background:none;border:0;color:var(--ink);font-size:28px;cursor:pointer}
+footer{padding:70px 6vw 110px;border-top:1px solid var(--line);color:var(--mut)}
+.reveal{transition:opacity .8s ease,transform .8s ease}.reveal.pre{opacity:0;transform:translateY(42px)}
+.v2 .hero-in{grid-template-columns:1fr;text-align:center}.v2 .sub{margin:auto}.v2 .cta{justify-content:center}.v2 .plate{border-radius:36px}
+.v3 .hero-in{grid-template-columns:.9fr 1.1fr}.v3 h1{text-transform:uppercase}
+.v4 .plate{border-radius:46% 54% 52% 48%}
+.v5 .hero{background-image:radial-gradient(2px 2px at 12% 22%,#fff,transparent),radial-gradient(2px 2px at 78% 14%,#fff,transparent),radial-gradient(1.5px 1.5px at 62% 72%,#fff,transparent),radial-gradient(2px 2px at 30% 84%,#fff,transparent),radial-gradient(1.5px 1.5px at 90% 58%,#fff,transparent)}
+@media(max-width:820px){.top nav{display:none}.hero{padding-top:100px}.hero-in,.v3 .hero-in{grid-template-columns:1fr;gap:26px}.visual{min-height:330px}.item{grid-template-columns:1fr}.price{font-size:18px}section{padding:72px 6vw}.bagbtn{bottom:70px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal.pre{opacity:1;transform:none}}
+</style></head>
+<body class="v4">
+<header class="top"><div class="brand">Umami Foodness</div><nav><a href="#casa">A casa</a><a href="#cardapio">Cardápio</a><a href="#visita">Visita</a><a href="https://www.instagram.com/umamifoodness/" target="_blank" rel="noopener">Instagram</a></nav></header>
+<div class="selo">Conceito</div>
+<main>
+<section class="hero"><div class="hero-in">
+<div><p class="kicker">Sushi e pokes no Barroco, Itaipuaçu</p><h1>Nem todo restaurante é só sobre comida.</h1><p class="sub">Espaço multi culinária com sushi, pokes com nomes das praias de Maricá, delivery e atendimento presencial num ambiente reservado.</p>
+<div class="cta"><a class="btn fill" href="#cardapio">Ver cardápio e pedir</a><a class="btn" href="https://wa.me/5521965116191" target="_blank" rel="noopener">WhatsApp (21) 96511 6191</a></div></div>
+<div class="visual" aria-hidden="true"><div class="orbit"></div><div class="plate">🍣</div></div>
+</div></section>
+<div class="marquee" aria-hidden="true"><div>Poke Itaipuaçu • Poke Araçatiba • Poke Ponta Negra • Poke Cordeirinho • Sushi e pokes • Poke Itaipuaçu • Poke Araçatiba • Poke Ponta Negra • Poke Cordeirinho • Sushi e pokes • Poke Itaipuaçu • Poke Araçatiba • Poke Ponta Negra • Poke Cordeirinho • Sushi e pokes • Poke Itaipuaçu • Poke Araçatiba • Poke Ponta Negra • Poke Cordeirinho • Sushi e pokes • Poke Itaipuaçu • Poke Araçatiba • Poke Ponta Negra • Poke Cordeirinho • Sushi e pokes • Poke Itaipuaçu • Poke Araçatiba • Poke Ponta Negra • Poke Cordeirinho • Sushi e pokes • Poke Itaipuaçu • Poke Araçatiba • Poke Ponta Negra • Poke Cordeirinho • Sushi e pokes • Poke Itaipuaçu • Poke Araçatiba • Poke Ponta Negra • Poke Cordeirinho • Sushi e pokes • </div></div>
+<section id="casa"><div class="wrap reveal"><p class="kicker">A casa</p><h2>Uma experiência para os sentidos</h2><p class="lead">O Espaço Umami Foodness fica no Barroco e mistura sushi, poke, salada e pratos quentes. O salão tem mural de Buda, mesas de madeira e clima silencioso e exclusivo. Os pokes especiais homenageiam Itaipuaçu, Araçatiba, Ponta Negra e Cordeirinho.</p><div class="facts"><div class="fact reveal"><b>Onde</b><p>Avenida Zumbi dos Palmares, quadra 68 lote 12, Barroco, Itaipuaçu</p></div><div class="fact reveal"><b>Horário</b><p>Terça a sábado das 18h às 23h. Domingo das 18h às 22h30. Segunda fechado</p></div><div class="fact reveal"><b>Como pedir</b><p>Delivery, retirada e atendimento presencial</p></div><div class="fact reveal"><b>Conceito</b><p>Espaço multi culinária com pokes das praias de Maricá</p></div></div></div></section>
+<section id="cardapio"><div class="wrap"><p class="kicker">Cardápio digital</p><h2>Escolha, monte a sacola e envie pelo WhatsApp.</h2>
+<p class="lead">Busque pelo nome, filtre pela categoria e adicione quantos quiser. O pedido sai montado para o WhatsApp oficial da casa.</p>
+<div class="tools"><input class="search" id="search" type="search" placeholder="Buscar no cardápio" aria-label="Buscar no cardápio"><span id="chips" style="display:contents"></span></div>
+<div id="list"></div><noscript><p class="lead">Ative o JavaScript para montar a sacola ou peça direto pelo WhatsApp (21) 96511 6191.</p></noscript></div></section>
+<section id="visita"><div class="wrap reveal"><p class="kicker">Visita e pedido</p><h2>Bateu a vontade. Chama a casa.</h2>
+<p class="lead">WhatsApp oficial (21) 96511 6191 e Instagram da casa sempre atualizados com as novidades do dia.</p>
+<div class="cta"><a class="btn fill" href="https://wa.me/5521965116191" target="_blank" rel="noopener">Pedir no WhatsApp</a><a class="btn" href="https://www.instagram.com/umamifoodness/" target="_blank" rel="noopener">Ver o Instagram</a></div></div></section>
+</main>
+<footer><div class="wrap"><b>Umami Foodness</b><p>Site conceito feito para apresentação. Cardápio com itens e preços coletados das fontes oficiais da casa em dezembro de 2026. Confirme disponibilidade, taxa e área de entrega no pedido.</p></div></footer>
+<button class="bagbtn" id="bagbtn">Ver sacola</button>
+<div class="drawer" id="drawer" role="dialog" aria-label="Sacola de pedidos"><div class="scrim" id="scrim"></div>
+<div class="panel"><button class="close" id="close" aria-label="Fechar sacola">×</button><h2>Sua sacola</h2>
+<div id="bagitems"></div><div class="total"><span>Subtotal</span><span id="subtotal">R$ 0,00</span></div>
+<label>Seu nome<input id="nome" autocomplete="name" placeholder="Como a casa te chama"></label>
+<label>Observação<textarea id="obs" rows="3" placeholder="Ponto, retirada, endereço ou algum cuidado"></textarea></label>
+<a class="send" id="send" href="https://wa.me/5521965116191" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+<p class="lead" style="font-size:14px">Nada é enviado sem você tocar no botão e confirmar na conversa.</p></div></div>
+<script>
+const MENU=[{"cat": "Pokes especiais", "name": "Poke Itaipuaçu", "desc": "Gohan, mix de cogumelos, manga, edamame, coco crocante, mix de nuts e chips de banana com molho spice shoyu", "price": 46.9}, {"cat": "Pokes especiais", "name": "Poke Araçatiba", "desc": "Gohan com furikake, abacate, camarão empanado na farinha de coco e chips de banana", "price": 54.9}, {"cat": "Pokes especiais", "name": "Poke Ponta Negra", "desc": "Poke especial da casa em homenagem à praia", "price": 49.9}, {"cat": "Pokes especiais", "name": "Poke Cordeirinho", "desc": "Poke especial da casa em homenagem à praia", "price": 45.9}, {"cat": "Pokes especiais", "name": "Poke Salmão Maçaricado", "desc": "Gohan, salmão maçaricado, manga, cebola roxa, cream cheese e cebolinha em porção individual", "price": 39.9}, {"cat": "Pokes especiais", "name": "Monte seu Poke", "desc": "Cada combinação é única. Valor a partir de", "price": 37.9}, {"cat": "Promoções", "name": "Oniguiri Mariká", "desc": "Bolinho de arroz japonês com recheio de camarão e maionese de laranja e mel. Porção com 2 unidades", "price": 27.9}, {"cat": "Promoções", "name": "Combinado Chiyo 30 peças", "desc": "Sashimis, niguiris, uramakis skin, hossomakis e hot Philadelphia", "price": 75.9}, {"cat": "Promoções", "name": "Combo Hot Lovers", "desc": "Temaki hot Boston, 12 hot rolls Philadelphia e Coca Cola lata", "price": 49.9}, {"cat": "Promoções", "name": "Dupla de Temakis", "desc": "Temaki Filadélfia e Temaki Hot Filadélfia", "price": 50.9}, {"cat": "Especiais do chef", "name": "Chizu Sake", "desc": "Salmão maçaricado envolto em cream cheese com gorgonzola selado. 8 peças", "price": 35.9}, {"cat": "Especiais do chef", "name": "Salmão Cup", "desc": "Salmão com gohan, cream cheese e cebolinha", "price": 34.9}, {"cat": "Especiais do chef", "name": "Sushi Burger", "desc": "Hambúrguer de salmão com arroz empanado na panko, cream cheese, sunomono, gergelim e cebolinha", "price": 39.9}, {"cat": "Especiais do chef", "name": "Sushi Dog", "desc": "Roll de arroz empanado com salmão, camarão crocante, cream cheese, cebolinha e gergelim", "price": 35.9}, {"cat": "Hot rolls", "name": "Hot Filadelfia", "desc": "Salmão com cream cheese, cebolinha, arroz e nori empanados na panko. Valor a partir de", "price": 11.9}, {"cat": "Hot rolls", "name": "Hot Max", "desc": "Salmão com cream cheese, nori e cebolinha empanado na panko. 8 peças", "price": 31.9}, {"cat": "Hot rolls", "name": "Hot Premium", "desc": "Salmão e cream cheese com camarão grelhado ao teriyaki. 10 peças", "price": 29.9}, {"cat": "Entradas", "name": "Ceviche de Salmão", "desc": "Cubos de salmão com cebola roxa, pimenta biquinho e limão. Porção de 200g", "price": 30.9}, {"cat": "Entradas", "name": "Ebi Furai", "desc": "Camarões empanados na panko com geleia de pimenta. 8 unidades", "price": 38.9}, {"cat": "Entradas", "name": "Salmão Ball", "desc": "Esferas de arroz com salmão, cream cheese e cebolinha. 6 unidades", "price": 19.9}, {"cat": "Entradas", "name": "Missoshiro", "desc": "Sopa de missô", "price": 16}, {"cat": "Pratos quentes", "name": "Yakisoba de Frango", "desc": "Macarrão de yakisoba com vegetais, frango e molho shoyu", "price": 28.9}, {"cat": "Pratos quentes", "name": "Yakisoba de Carne", "desc": "Macarrão de yakisoba com vegetais, alcatra e molho shoyu", "price": 30.9}, {"cat": "Pratos quentes", "name": "Yakisoba Supremo", "desc": "Camarão, frango e alcatra com vegetais e molho shoyu", "price": 45.9}, {"cat": "Leves", "name": "Salada Caesar", "desc": "Salada da casa", "price": 27.9}, {"cat": "Leves", "name": "Wrap Frango Teriyaki", "desc": "Wrap da casa. Valor a partir de", "price": 22}, {"cat": "Leves", "name": "Bowl Especial", "desc": "Bowl da casa", "price": 39.9}, {"cat": "Leves", "name": "Bowl Premium", "desc": "Bowl da casa", "price": 42.9}],WA="5521965116191",NAME="Umami Foodness";
+const bag=new Map();const money=v=>"R$ "+v.toFixed(2).replace(".",",");
+const cats=[...new Set(MENU.map(i=>i.cat))];let cat="Tudo",q="";
+const chips=document.getElementById("chips"),list=document.getElementById("list");
+["Tudo",...cats].forEach(c=>{const b=document.createElement("button");b.className="chip"+(c==="Tudo"?" on":"");b.textContent=c;b.onclick=()=>{cat=c;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));render()};chips.appendChild(b)});
+document.getElementById("search").addEventListener("input",e=>{q=e.target.value.toLowerCase();render()});
+function render(){list.innerHTML="";let shown=0;
+ cats.forEach(c=>{if(cat!=="Tudo"&&cat!==c)return;const items=MENU.filter(i=>i.cat===c&&(i.name+" "+i.desc).toLowerCase().includes(q));if(!items.length)return;
+  const h=document.createElement("h3");h.className="cat";h.textContent=c;list.appendChild(h);
+  items.forEach(i=>{shown++;const d=document.createElement("article");d.className="item";
+   d.innerHTML="<div><h3></h3><p></p></div><div><div class=price></div><button class=add>Adicionar</button></div>";
+   d.querySelector("h3").textContent=i.name;d.querySelector("p").textContent=i.desc;
+   d.querySelector(".price").textContent=i.price==null?"Valor a confirmar":money(i.price);
+   d.querySelector(".add").onclick=()=>{bag.set(i.name,(bag.get(i.name)||0)+1);update();openBag(false)};
+   list.appendChild(d)})});
+ if(!shown)list.innerHTML="<p class=lead>Nada encontrado com essa busca.</p>"}
+function totals(){let n=0,t=0,unknown=false;bag.forEach((qty,name)=>{const i=MENU.find(x=>x.name===name);n+=qty;if(i.price==null)unknown=true;else t+=i.price*qty});return{n,t,unknown}}
+function update(){const{n,t,unknown}=totals();document.getElementById("bagbtn").textContent=n?("Sacola com "+n+" item"+(n>1?"s":"")+" • "+(unknown?"valor a confirmar":money(t))):"Ver sacola";
+ const box=document.getElementById("bagitems");box.innerHTML=n?"":"<p class=lead>Sua sacola está vazia. Escolha algo gostoso no cardápio.</p>";
+ bag.forEach((qty,name)=>{const i=MENU.find(x=>x.name===name);const r=document.createElement("div");r.className="row";
+  r.innerHTML="<div><b></b><br><small></small></div><div class=qty><button aria-label='Diminuir'>−</button><span></span><button aria-label='Aumentar'>+</button></div>";
+  r.querySelector("b").textContent=name;r.querySelector("small").textContent=i.price==null?"Valor a confirmar":money(i.price*qty);
+  r.querySelector("span").textContent=qty;const bs=r.querySelectorAll("button");
+  bs[0].onclick=()=>{qty>1?bag.set(name,qty-1):bag.delete(name);update()};
+  bs[1].onclick=()=>{bag.set(name,qty+1);update()};box.appendChild(r)});
+ document.getElementById("subtotal").textContent=unknown?"A confirmar":money(t);
+ const nome=document.getElementById("nome").value.trim(),obs=document.getElementById("obs").value.trim();
+ let msg="Olá "+NAME+"! Quero fazer um pedido.\n\n";
+ bag.forEach((qty,name)=>{const i=MENU.find(x=>x.name===name);msg+=qty+"x "+name+(i.price==null?" (valor a confirmar)":" - "+money(i.price*qty))+"\n"});
+ msg+="\nSubtotal "+(unknown?"a confirmar":money(t));
+ if(nome)msg+="\nNome "+nome;if(obs)msg+="\nObservação "+obs;
+ document.getElementById("send").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg)}
+function openBag(open=true){document.getElementById("drawer").classList.toggle("open",open)}
+document.getElementById("bagbtn").onclick=()=>openBag(true);
+document.getElementById("close").onclick=()=>openBag(false);
+document.getElementById("scrim").onclick=()=>openBag(false);
+["nome","obs"].forEach(id=>document.getElementById(id).addEventListener("input",update));
+render();update();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("pre",!e.isIntersecting)),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>{el.classList.add("pre");io.observe(el)});
+</script></body></html>
